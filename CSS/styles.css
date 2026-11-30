@@ -196,10 +196,11 @@ textarea{
     margin-bottom:10px;
 }
 
-/* .skills-options input[type='checkbox']  {
+/* .skills-options input[type='checkbox']  { 
   width: 40px;
   height: 40px;
-} */
+}
+ */
 
 .skills-options li {
     display: flex;
