@@ -226,3 +226,20 @@ textarea{
 .coment{
     padding:8px;
 }
+
+form{
+    margin-bottom: 200px;
+}
+
+
+.form-input:focus + .form-label {
+   color:red;
+}
+
+.form-field-mail {
+    position: relative;
+}
+
+.form-label{
+    position:absolute;
+}
