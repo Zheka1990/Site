@@ -240,10 +240,23 @@ form{
    color:red;
 }
 
-.form-field.mail {
+.form-field.name{
     position: relative;
 }
 
-.form-label{
+.form-label.name{
     position:absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateY(-50%);
+}
+
+.form-field.mail{
+    position: relative;
+}
+.form-label.name{
+    position:absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateY(-50%);
 }
