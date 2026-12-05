@@ -236,8 +236,9 @@ form{
 }
 
 
-.form-input:focus + .form-label {
-   color:red;
+.form-input:focus + .form-label ,.form-input:not(:placeholder-shown) + .form-label{ 
+   transform: translateY(-50px);
+   color:tomato;
 }
 
 .form-field.name{
@@ -249,14 +250,18 @@ form{
     top: 20px;
     left: 50%;
     transform: translateY(-50%);
+
+    transition: transform 250ms linear;
 }
 
 .form-field.mail{
     position: relative;
 }
-.form-label.name{
+.form-label.mail{
     position:absolute;
     top: 20px;
     left: 50%;
     transform: translateY(-50%);
+    transition: transform 250ms linear;
 }
+ 
