@@ -236,7 +236,7 @@ form{
 }
 
 
-Олдскульная техника
+/* Олдскульная техника */
 
 /* .form-input:focus + .form-label ,.form-input:not(:placeholder-shown) + .form-label{ 
    transform: translateY(-50px);
@@ -283,14 +283,14 @@ form{
 
 .form-input:focus ~ .icon{
     background-color: green;
-    
-} */
+}
+ */
 
 
-Новая техника
+/* Новая техника */
 
 .form-field.name{
-    position: relative;
+    position:relative;
 }
 
 .form-label.name{
@@ -328,6 +328,11 @@ form{
     background-color: red;
 }
 
-.form:focus-within {
+.form-field:focus-within > .icon{
     background-color: green;
+}
+
+.form-field:focus-within > .form-label{
+    transform: translateY(-50px);
+    color:tomato;
 }
