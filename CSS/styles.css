@@ -236,7 +236,9 @@ form{
 }
 
 
-.form-input:focus + .form-label ,.form-input:not(:placeholder-shown) + .form-label{ 
+Олдскульная техника
+
+/* .form-input:focus + .form-label ,.form-input:not(:placeholder-shown) + .form-label{ 
    transform: translateY(-50px);
    color:tomato;
 }
@@ -265,3 +267,67 @@ form{
     transition: transform 250ms linear;
 }
  
+
+.icon{
+    position:absolute;
+    top:10px;
+    left:40%;
+    transform:translateY(-50%);
+
+    display: inline-block;
+    width: 20px;
+    height:20px;
+    background-color: red;
+}
+
+
+.form-input:focus ~ .icon{
+    background-color: green;
+    
+} */
+
+
+Новая техника
+
+.form-field.name{
+    position: relative;
+}
+
+.form-label.name{
+    position:absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateY(-50%);
+
+    transition: transform 250ms linear;
+}
+
+
+.form-field.mail{
+    position: relative;
+}
+
+.form-label.mail{
+    position:absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateY(-50%);
+    transition: transform 250ms linear;
+}
+ 
+
+.icon{
+    position:absolute;
+    top:50%;
+    left:40%;
+    transform:translateY(-50%);
+
+    display: inline-block;
+    width: 20px;
+    height:20px;
+    background-color: red;
+}
+
+.form:focus-within {
+    background-color: green;
+}
