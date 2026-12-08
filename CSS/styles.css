@@ -336,3 +336,19 @@ form{
     transform: translateY(-50px);
     color:tomato;
 }
+
+.form-field{
+    position:relative;
+}
+
+.form-field:focus-within > .icon{
+    background-color: blue;
+}
+
+.form-field:focus-within > .form-label{
+    transform:translateY(-50px);
+}
+
+.form-input(not(:placeholder-shown)) + .form-label{
+    transform:translateY(-50px);
+}
