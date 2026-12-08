@@ -343,12 +343,13 @@ form{
 
 .form-field:focus-within > .icon{
     background-color: blue;
+    transform:translateY(-50px);
 }
 
 .form-field:focus-within > .form-label{
     transform:translateY(-50px);
 }
 
-.form-input(not(:placeholder-shown)) + .form-label{
+.form-input (not(:placeholder-shown)) + .form-label{
     transform:translateY(-50px);
 }
