@@ -367,7 +367,7 @@ form{
 }
 
 
-.checkbox:checked ~ .checkbox-icon{
+.checkbox:checked + .checkbox-icon{
     background-color:green;
 
 }
