@@ -353,3 +353,21 @@ form{
 .form-input (not(:placeholder-shown)) + .form-label{
     transform:translateY(-50px);
 }
+
+.checkbox{
+    appearance: none;
+    position:absolute;
+}
+
+.checkbox-icon{
+    display:inline-block;
+    width:20px;
+    height:20px;
+    background-color:tomato;
+}
+
+
+.checkbox:checked ~ .checkbox-icon{
+    background-color:green;
+
+}
