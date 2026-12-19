@@ -142,7 +142,7 @@ span{
     background-color:green;
     width: 20px;
     height: 20px;   
-    transition: background-color 5000ms, color 5000ms;
+    transition: background-color 5000ms linear, color 5000ms linear;
     transform:translateY(calc(-50% + 100px));
 }
 
