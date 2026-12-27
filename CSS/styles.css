@@ -387,3 +387,19 @@ form{
 .checkbox:checked ~ .checkbox-text{
     transform:translateX(30px);
 }
+
+
+ @media (min-width: 800px) {
+    .container{
+        background-color: aqua;
+}
+
+        p{
+            color:tomato;
+        
+    }
+
+    .Zheka{
+        font-size:100px;
+    }
+}
